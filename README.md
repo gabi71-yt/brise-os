@@ -6,6 +6,8 @@
 
 Créé par **Gabin** et **Muse**.
 
+> ⚠️ **Nouvelle distribution en phase de test** — testez Brise OS d'abord dans une machine virtuelle (VirtualBox conseillée : 4 Go de RAM, 4 cœurs, accélération 3D), avant de l'installer sur un vrai PC.
+
 Brise OS est une distribution Linux légère pour tous les PC 64-bit (Intel, AMD, Nvidia).
 Basée sur le noyau **Linux 6.18.70 LTS** (vanilla, kernel.org) et **Debian trixie**, elle est
 pensée pour tout le monde : les débutants qui découvrent Linux comme les amateurs qui
@@ -152,5 +154,7 @@ non-root session, signed Debian repositories, no remote servers installed.
 No disk encryption, no pre-installed firewall and no Secure Boot (yet).
 
 Recommended VirtualBox settings: 4 GB RAM, 4 cores, 3D acceleration.
+
+Brise OS is a NEW distribution, still in testing phase — please test it first in a virtual machine (VirtualBox recommended) before installing it on a real PC.
 
 Created by **Gabin** and **Muse**.
