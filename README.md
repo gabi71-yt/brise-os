@@ -1,6 +1,6 @@
 # Brise OS 1.0 « Cabriolet »
 
-![Logo Brise OS](images/brise-logo.png)
+<p align="center"><img src="images/brise-logo.png" width="200" alt="Logo Brise OS"></p>
 
 **Simple, léger, facile et sécurisé — pour tout débutant et amateur de Linux.**
 
