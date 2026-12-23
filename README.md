@@ -15,19 +15,19 @@ veulent un système rapide, propre et beau.
 
 ---
 
-## 🖼️ Le bureau
+## 📸 Brise OS en images
 
-Trois fonds d'écran sont livrés avec le système (changeables dans les Réglages),
-tous avec la Golf 3 cabriolet :
+![Le bureau](images/capture-bureau.png)
+*Le bureau : icônes Fichiers, Navigateur, Boutique, Terminal et Installer Brise, Corbeille, barre des tâches avec l'heure*
 
-![Fond d'écran — coucher de soleil](images/wallpaper-01-coucher-soleil.png)
-*Coucher de soleil sur la route côtière*
+![Le menu du clic droit](images/capture-menu-clic-droit.png)
+*Le menu du clic droit sur le bureau : Actualiser, Nouveau fichier / dossier, Coller, Ouvrir le terminal, Paramètres…*
 
-![Fond d'écran — côte de jour](images/wallpaper-02-cote-jour.png)
-*Côte de jour, mer turquoise*
+![L'installateur](images/capture-installateur.png)
+*L'installateur : langue, clavier AZERTY, fuseau Europe/Paris, résolution et création de l'utilisateur*
 
-![Fond d'écran — nuit néon](images/wallpaper-03-nuit-neon.png)
-*Nuit néon — aussi le fond de l'écran de connexion*
+![Les Réglages](images/capture-reglages.png)
+*Les Réglages en une page : Wi-Fi, Son et Écran*
 
 ---
 
